@@ -95,6 +95,16 @@
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
+### Constitution Alignment Requirements *(mandatory)*
+
+- **CA-001 Reliability**: Specification MUST define uncertainty conditions that force no-motion behavior.
+- **CA-002 Determinism**: Specification MUST define ordered pre-actuation safety gates and expected outcomes.
+- **CA-003 Boundaries**: Specification MUST identify impacted modules (voice, intent, vision, control, telemetry) and interface changes.
+- **CA-004 Testability**: Specification MUST describe HAL/mocking strategy for deterministic testing without hardware.
+- **CA-005 Performance**: Specification MUST state numeric p95 budgets for camera inference and control-loop latency on Raspberry Pi 5.
+- **CA-006 Privacy**: Specification MUST state telemetry data classes and explicit opt-in behavior for any raw audio/frame capture.
+- **CA-007 Debuggability**: Specification MUST define structured logging fields, including request/session ID propagation.
+
 ### Key Entities *(include if feature involves data)*
 
 - **[Entity 1]**: [What it represents, key attributes without implementation]

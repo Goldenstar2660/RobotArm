@@ -68,6 +68,11 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] T007 Create base models/entities that all stories depend on
 - [ ] T008 Configure error handling and logging infrastructure
 - [ ] T009 Setup environment configuration management
+- [ ] T010 Implement deterministic pre-actuation safety gate pipeline in src/control/
+- [ ] T011 [P] Introduce HAL interfaces and mock/fake hardware adapters in src/control/ and tests/
+- [ ] T012 [P] Define structured logging schema with request/session ID propagation across modules
+- [ ] T013 Define and document Raspberry Pi 5 p95 latency budgets for inference and control loop
+- [ ] T014 Configure privacy-default telemetry settings (raw audio/frame capture off by default)
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -156,6 +161,7 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] TXXX [P] Additional unit tests (if requested) in tests/unit/
 - [ ] TXXX Security hardening
 - [ ] TXXX Run quickstart.md validation
+- [ ] TXXX Constitution compliance audit (safety, determinism, boundaries, testability, privacy, observability)
 
 ---
 

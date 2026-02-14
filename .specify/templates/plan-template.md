@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] Reliability-first: uncertain or conflicting intent/vision paths fail closed with no actuation
+- [ ] Deterministic safety gates: explicit ordered gate sequence is defined and replayable
+- [ ] Module boundaries: changes respect voice/intent/vision/control/telemetry contracts
+- [ ] HAL testability: core logic uses abstraction and includes mock/fake-based tests
+- [ ] Pi 5 performance budgets: p95 latency budgets defined for inference and control loop
+- [ ] Privacy defaults: no raw audio/frame logging unless explicit opt-in is documented
+- [ ] Debuggability: structured logs include propagated request/session IDs and gate outcomes
 
 ## Project Structure
 
